@@ -1,0 +1,7 @@
+*.exe
+*.zip
+*.wav
+*.mp3
+sound.txt
+outputs.txt
+*.pdb
